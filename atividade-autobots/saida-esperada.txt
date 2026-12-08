@@ -1,0 +1,4 @@
+Energon total: 1350.0
+Encontrado: Bumblebee
+Energon do Ratchet: 280.0
+Classificacao: PADRAO

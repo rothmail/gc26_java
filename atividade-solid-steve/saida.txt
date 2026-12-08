@@ -1,0 +1,63 @@
+VELHO STEVE - F?BRICA DE PICARETAS (vers?o SOLID)
+
+=== FABRICANDO PICARETA ===
+Material: MADEIRA
+Durabilidade: 50
+For?a: 5
+Picareta de madeira fabricada com sucesso!
+
+=== FABRICANDO PICARETA ===
+Material: PEDRA
+Durabilidade: 70
+For?a: 8
+Picareta de pedra fabricada com sucesso!
+
+=== FABRICANDO PICARETA ===
+Material: FERRO
+Durabilidade: 100
+For?a: 12
+Picareta de ferro fabricada com sucesso!
+
+Picaretas fabricadas:
+  ? Picareta de madeira (D: 50, F: 5)
+  ? Picareta de pedra (D: 70, F: 8)
+  ? Picareta de ferro (D: 100, F: 12)
+
+  Usando picaretas para minerar...
+
+=== MINERANDO COM PICARETA DE FERRO ===
+Durabilidade atual: 100
+For?a: 12
+Blocos a minerar: 30
+
+Minerados 30 blocos
+Durabilidade restante: 70
+
+=== MINERANDO COM PICARETA DE FERRO ===
+Durabilidade atual: 70
+For?a: 12
+Blocos a minerar: 20
+
+Minerados 20 blocos
+Durabilidade restante: 50
+
+ Criando picareta de ouro...
+
+=== FABRICANDO PICARETA ===
+Material: OURO
+Durabilidade: 30
+For?a: 15
+Picareta de ouro fabricada com sucesso!
+
+ Reparando a picareta de ferro...
+
+=== REPARANDO PICARETA DE FERRO ===
+Durabilidade atual: 50
+Quantidade a reparar: 50
+ Durabilidade nova: 100
+
+Estado final das picaretas:
+  ? Picareta de madeira (D: 50, F: 5)
+  ? Picareta de pedra (D: 70, F: 8)
+  ? Picareta de ferro (D: 100, F: 12)
+  ? Picareta de ouro (D: 30, F: 15)
